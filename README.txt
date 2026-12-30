@@ -1,4 +1,4 @@
-VL SON Badminton
+﻿VL SON Badminton
 
 Mở index.html trong trình duyệt sau khi giải nén toàn bộ gói ZIP. Trang chạy trực tiếp trên máy, không cần cài thêm phần mềm. Để chia sẻ một tệp duy nhất, dùng bản VL_SON_Badminton.html có sẵn ảnh, CSS và JavaScript.
 
@@ -9,8 +9,8 @@ Các mục trong trang
 • Đây là bản minh họa giao diện. Cỡ giày, giỏ hàng, theo dõi, yêu thích và voucher chỉ có hiệu lực trong phiên xem và đặt lại khi tải lại trang. Tài khoản khách và Chat trả lời tự động chạy trên máy. Khách có thể bấm gọi điện hoặc gửi email đặt mua. Trang không tự gửi đơn hoặc xử lý thanh toán.
 
 Cấu trúc
-• index.html chứa bố cục và liên kết cuối trang. style.css định dạng cho máy tính và điện thoại.
-• app.js chứa mảng products, giá theo nghìn đồng, liên kết thông số và nguồn ảnh, tìm kiếm, voucher và giỏ hàng. Muốn chỉnh sửa, dùng bản mã nguồn. Tệp HTML độc lập không tự cập nhật khi sửa mã nguồn.
+• template.html chứa bố cục và liên kết cuối trang. style.css định dạng cho máy tính và điện thoại.
+• app.js chứa mảng products, giá theo nghìn đồng, liên kết thông số và nguồn ảnh, tìm kiếm, voucher và giỏ hàng. Muốn chỉnh sửa, dùng bản mã nguồn. Chạy node build.cjs để tạo lại index.html và VL_SON_Badminton.html sau khi sửa mã nguồn.
 • images chứa ảnh đã tối ưu cho web. Ảnh ở thẻ sản phẩm là ảnh tham khảo từ các trang ghi trong products. Ảnh quảng bá và biểu tượng danh mục được tạo bằng công cụ ImageGen tích hợp. Banner giày dùng ảnh Yonex 65Z3 của Central Tennis làm tham chiếu. Kiểm tra quyền sử dụng ảnh trước khi đăng bán công khai.
 
 Câu lệnh tạo ảnh
@@ -32,3 +32,4 @@ Use case: ui-mockup assets. Single sprite sheet containing EXACTLY EIGHT separat
 Top row left to right: 1. bright orange coupon ticket with white percent symbol, tiny gold coins on pale orange disk; 2. two crossed red and navy badminton rackets with crisp strings, pale blue disk; 3. white and vivid blue low top badminton shoe with orange sole in 3/4 view on light cyan disk; 4. a single classic beautiful white feather badminton shuttlecock with red binding stripe and cream cork tip angled to left on light mint disk.
 Bottom row left to right: 5. coiled ring of bright red badminton racket string with a simple navy paper band over one part of the ring on pale pink disk; 6. three rolls of badminton grip tape in different colors, yellow red and blue, with one blue grip tape naturally uncurling in front, on pale periwinkle disk; 7. bright red handled shopping bag with a yellow five point star on it, two tiny yellow stars floating nearby, soft yellow disk; 8. cute large glossy pinkish-red heart with small white glint on front on a pale pink disk.
 Consistent uniform style, cheerful, punchy, very readable at small scale. Precise grid centers x=12.5,37.5,62.5,87.5% and y=25%,75%. No words, no labels, no watermarks.
+
