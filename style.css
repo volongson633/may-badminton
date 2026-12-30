@@ -193,7 +193,7 @@ dialog::backdrop{background:#0008}
 .expanded #preview{cursor:zoom-out}
 .expanded #preview .photo{max-height:65dvh;margin:auto}
 .expanded #preview .photo img{width:96%;height:96%}
-#credit{margin-left:auto}
+.thumbnails:not(:has(button)){display:none}
 .details a{font-size:13px;color:#7135ae}
 .details a:hover{text-decoration:underline}
 .quantity{display:flex;align-items:center;gap:14px}

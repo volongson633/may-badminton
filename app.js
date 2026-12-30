@@ -2,18 +2,18 @@
 
 // Giá tính theo nghìn đồng. Mỗi cặp ảnh gồm tên tệp WebP (bỏ đuôi) và liên kết nguồn.
 const products = [
-  {"name":"Vợt Yonex Astrox 100ZZ VA","brand":"Yonex","category":1,"price":4999,"from":true,"link":"https://shopvnb.com/vot-cau-long-yonex-astrox-100zz-va.html?cn=81","images":[["astrox","https://www.yonex.com/products/astrox-100-zz-va"],["astrox-detail","https://www.yonex.com/products/astrox-100-zz-va"]]},
-  {"name":"Vợt Li-Ning Axforce 80","brand":"Li-Ning","category":1,"price":3391,"from":true,"link":"https://shopvnb.com/vot-cau-long-lining-axforce-80.html?cn=2","images":[["axforce","https://www.liningtw.com/products/axforce80"]]},
-  {"name":"Vợt Victor Thruster Ryuga CLS","brand":"Victor","category":1,"price":986,"from":true,"link":"https://shopvnb.com/vot-cau-long-victor-thruster-ryuga-cls.html?cn=105","images":[["ryuga","https://honly.com.my/categories-listing/product/9935-victor-ryuga-cls-badminton-racquet-purple"]]},
-  {"name":"Giày Yonex SHB 65Z3 Men","brand":"Yonex","category":2,"price":2600,"from":false,"link":"https://shopvnb.com/giay-cau-long-yonex-shb-65z3-men.html?active=13993","images":[["shb","https://centraltennis.co.uk/products/yonex-power-cushion-65z3-shb65z3mex-2023"],["shb-detail","https://shopee.vn/Gi%C3%A0y-C%E1%BA%A7u-L%C3%B4ng-Yonex-SHB-65Z3-m%E1%BA%A7u-tr%E1%BA%AFng-xanh-i.1241605232.24076227714"]]},
-  {"name":"Giày Victor A970NTD","brand":"Victor","category":2,"price":1400,"from":true,"link":"https://shopvnb.com/giay-cau-long-victor-a970ntd.html?cn=107","images":[["victor","https://shopvnb.com/giay-cau-long-victor-a970ntd.html"]]},
-  {"name":"Ống cầu Hải Yến S70","brand":"Hải Yến","category":3,"price":295,"from":true,"link":"https://shopvnb.com/ong-cau-long-hai-yen-s70.html?cn=52","images":[["hai-yen","https://nicsports.vn/cau-hai-yen-s70"]]},
-  {"name":"Ống cầu Vina Star Đen","brand":"Vina Star","category":3,"price":175,"from":false,"link":"https://shopvnb.com/ong-cau-long-vina-star-den.html?cn=34","images":[["vina-star","https://dungcuthethaobinhduong.net/ong-cau-long-vina-den-hop-5-qua"]]},
-  {"name":"Quấn cán Yonex AC102EX · 3 cuộn","brand":"Yonex","category":4,"price":120,"from":true,"link":"https://shopvnb.com/quan-can-yonex-xin-ac-102-ex-3in1-.html?cn=27","images":[["ac102ex","https://badmintonhq.co.uk/products/yonex-ac102ex-super-grap-badminton-overgrip-3-pack-blue"]]},
-  {"name":"Dây cước Yonex BG65","brand":"Yonex","category":4,"price":100,"from":true,"link":"https://shopvnb.com/day-cuoc-cang-vot-yonex-bg-65.html?cn=31","images":[["bg65","https://www.smashgear.co.uk/products/yonex-bg65-0-70mm-badminton-set"]]},
-  {"name":"Ống cầu Yonex AS40","brand":"Yonex","category":3,"price":1659,"from":false,"link":"https://shopvnb.com/ong-cau-long-yonex-as40.html?cn=81","images":[["as40","https://www.sportsuncle.com/yonex-aerosensa-40-feather-shuttlecock.html?srsltid=AfmBOoo4UUgLIHZq_W1Ee01I3w27h6goW3RzP0hfZPPD0gZ2VFGewoY_"]]},
-  {"name":"Giày Li-Ning AYAT013-1","brand":"Li-Ning","category":2,"price":2590,"from":false,"link":"https://shopvnb.com/giay-cau-long-lining-ayat013-1.html","images":[["lining","https://li-ningsports.co.uk/products/li-ning-mirage-pro-badminton-shoes-white"],["lining-detail","https://lining.center/catalog/krossovki/krossovki_li_ning_dlya_badmintona_model_ayat013_1/"]]},
-  {"name":"Vợt Yonex Nanoflare 1000Z","brand":"Yonex","category":1,"price":4500,"from":false,"link":"https://shopvnb.com/vot-cau-long-yonex-nanoflare-1000z.html","images":[["nanoflare","https://www.yonex.com/products/nanoflare-1000-z"],["nanoflare-detail","https://badmintonhq.co.uk/products/yonex-nanoflare-1000-z-4u-badminton-racket-lightning-yellow"]]}
+  {"name":"Vợt Yonex Astrox 100ZZ VA","brand":"Yonex","category":1,"price":4999,"from":true,"link":"https://shopvnb.com/vot-cau-long-yonex-astrox-100zz-va.html?cn=81","images":[["astrox","https://cdn.shopvnb.com/uploads/gallery/vot-cau-long-yonex-astrox-100zz-va-grayish-beige-chinh-hang_1758152558.webp"],["astrox-detail","https://cdn.shopvnb.com/uploads/gallery/vot-cau-long-yonex-astrox-100zz-va-grayish-beige-chinh-hang-1_1758152562.webp"]]},
+  {"name":"Vợt Li-Ning Axforce 80","brand":"Li-Ning","category":1,"price":3391,"from":true,"link":"https://shopvnb.com/vot-cau-long-lining-axforce-80.html?cn=2","images":[["axforce","https://cdn.shopvnb.com/uploads/san_pham/vot-cau-long-lining-axforce-80-chinh-hang-2.webp"]]},
+  {"name":"Vợt Victor Thruster Ryuga CLS","brand":"Victor","category":1,"price":986,"from":true,"link":"https://shopvnb.com/vot-cau-long-victor-thruster-ryuga-cls.html?cn=105","images":[["ryuga","https://cdn.shopvnb.com/uploads/gallery/1vot-cau-long-victor-thruster-ryuga-cls-i-chinh-hang_1782961829.webp"]]},
+  {"name":"Giày Yonex SHB 65Z3 Men","brand":"Yonex","category":2,"price":2600,"from":false,"link":"https://shopvnb.com/giay-cau-long-yonex-shb-65z3-men.html?active=13993","images":[["shb","https://cdn.shopvnb.com/uploads/san_pham/giay-cau-long-yonex-shb-65z3-men-trang-do-new-2022-2.webp"],["shb-detail","https://cdn.shopvnb.com/uploads/san_pham/giay-cau-long-yonex-shb-65z3-men-trang-do-new-2022-1.webp"]]},
+  {"name":"Giày Victor A970NTD","brand":"Victor","category":2,"price":1400,"from":true,"link":"https://shopvnb.com/giay-cau-long-victor-a970ntd.html?cn=107","images":[["victor","https://cdn.shopvnb.com/uploads/gallery/giay-cau-long-victor-a970ntd-lt-trang-tim-chinh-hang_1787169276.webp"]]},
+  {"name":"Ống cầu Hải Yến S70","brand":"Hải Yến","category":3,"price":295,"from":true,"link":"https://shopvnb.com/ong-cau-long-hai-yen-s70.html?cn=52","images":[["hai-yen","https://cdn.shopvnb.com/uploads/san_pham/ong-cau-long-hai-yen-s70-1.webp"]]},
+  {"name":"Ống cầu Vina Star Đen","brand":"Vina Star","category":3,"price":175,"from":false,"link":"https://shopvnb.com/ong-cau-long-vina-star-den.html?cn=34","images":[["vina-star","https://cdn.shopvnb.com/uploads/gallery/ong-cau-long-vina-star-den_1755829933.webp"]]},
+  {"name":"Quấn cán Yonex AC102EX · 3 cuộn","brand":"Yonex","category":4,"price":120,"from":true,"link":"https://shopvnb.com/quan-can-yonex-xin-ac-102-ex-3in1-.html?cn=27","images":[["ac102ex","https://cdn.shopvnb.com/uploads/san_pham/quan-can-yonex-xin-ac-102-ex-3in1--1.webp"]]},
+  {"name":"Dây cước Yonex BG65","brand":"Yonex","category":4,"price":100,"from":true,"link":"https://shopvnb.com/day-cuoc-cang-vot-yonex-bg-65.html?cn=31","images":[["bg65","https://cdn.shopvnb.com/uploads/san_pham/day-cang-cuoc-vot-yonex-bg65-1.webp"]]},
+  {"name":"Ống cầu Yonex AS40","brand":"Yonex","category":3,"price":1659,"from":false,"link":"https://shopvnb.com/ong-cau-long-yonex-as40.html?cn=81","images":[["as40","https://cdn.shopvnb.com/uploads/san_pham/ong-cau-long-yonex-as40-1.webp"]]},
+  {"name":"Giày Li-Ning AYAT013-1","brand":"Li-Ning","category":2,"price":2590,"from":false,"link":"https://shopvnb.com/giay-cau-long-lining-ayat013-1.html","images":[["lining","https://cdn.shopvnb.com/uploads/gallery/giay-cau-long-lining-ayat013-1-trang-noi-dia-trung_1727221286.jpg"],["lining-detail","https://cdn.shopvnb.com/uploads/gallery/giay-cau-long-lining-ayat013-1-trang-noi-dia-trung-1_1727221291.jpg"]]},
+  {"name":"Vợt Yonex Nanoflare 1000Z","brand":"Yonex","category":1,"price":4500,"from":false,"link":"https://shopvnb.com/vot-cau-long-yonex-nanoflare-1000z.html","images":[["nanoflare","https://cdn.shopvnb.com/uploads/gallery/vot-cau-long-yonex-nanoflare-1000z-chinh-hang_1724879837.webp"],["nanoflare-detail","https://cdn.shopvnb.com/uploads/gallery/vot-cau-long-yonex-nanoflare-1000z-xach-tay-2_1710292762.webp"]]}
 ];
 
 const $ = selector => document.querySelector(selector);
@@ -44,10 +44,20 @@ const file = name => 'images/' + name + '.webp';
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d').replace(/[^a-z0-9]/g,'');
 const best = (sum, savedOnly=false) => vouchers.findLast(v => sum >= v.min && (!savedOnly || saved.has(v.off)));
 
+// S? ki?n error c?a ?nh c?n ???c b?t ? giai ?o?n capture.
+document.addEventListener('error', event => {
+  const img = event.target;
+  if (!(img instanceof HTMLImageElement) || !img.dataset.fallback) return;
+  const name = img.dataset.fallback;
+  delete img.dataset.fallback;
+  img.className = name;
+  img.src = file(name);
+}, true);
+
 function photo(i, n=0) {
   const p = products[i];
-  const name = p.images[n][0];
-  return `<span class="photo"><img class="${name}" alt="${p.name}" src="${file(name)}"></span>`;
+  const [name, url] = p.images[n];
+  return `<span class="photo"><img data-fallback="${name}" referrerpolicy="no-referrer" alt="${p.name}" src="${url}"></span>`;
 }
 
 function show(kind, title, html) {
@@ -200,7 +210,6 @@ function details(index,deal=false) {
         <button id="preview" data-action="zoom" aria-label="Phóng to ảnh">${photo(index)}</button>
         <div class="thumbnails">
           ${p.images.length>1?p.images.map((_,j)=>`<button data-thumb="${j}" aria-pressed="${j===0}">${photo(index,j)}</button>`).join(''):''}
-          <a id="credit" href="${p.images[0][1]}" target="_blank" rel="noopener">Nguồn ảnh ↗</a>
         </div>
       </div>
       <div class="info">
@@ -349,7 +358,6 @@ document.addEventListener('click',event=>{
     $('#count').textContent=chosen.n;
   } else if ('thumb' in d) {
     $('#preview').innerHTML=photo(chosen.index,+d.thumb);
-    $('#credit').href=products[chosen.index].images[+d.thumb][1];
     content.querySelectorAll('[data-thumb]').forEach(b=>b.setAttribute('aria-pressed',b===el));
   } else if (d.line) {
     const line=lines.get(d.line);
