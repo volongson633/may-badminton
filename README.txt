@@ -6,7 +6,7 @@ Các mục trong trang
 • Nhấn vào ảnh hoặc tên để xem chi tiết sản phẩm. Bấm ảnh lần nữa để phóng to. Một số mẫu có thêm góc chụp hoặc phiên bản màu khác.
 • Giá sản phẩm tham khảo ShopVNB. Với giá “Từ”, giỏ hàng dùng mức thấp nhất. Màu sắc và bao bì thực tế có thể khác ảnh tùy phiên bản. Liên kết đến thông số và nguồn ảnh cần Internet.
 • Flash Sale minh họa giá một sản phẩm sau mã tốt nhất. Đồng hồ đếm đến khi đổi thứ tự gợi ý lúc nửa đêm. Khi thêm hàng từ Flash Sale, mã tương ứng được lưu. Giỏ áp dụng tối đa một mã đủ điều kiện cho cả đơn.
-• Đây là bản minh họa giao diện. Cỡ giày, giỏ hàng, theo dõi, yêu thích và voucher chỉ có hiệu lực trong phiên xem và đặt lại khi tải lại trang. Tài khoản khách và Chat trả lời tự động chạy trên máy. Trang không nhận đơn hay thanh toán.
+• Đây là bản minh họa giao diện. Cỡ giày, giỏ hàng, theo dõi, yêu thích và voucher chỉ có hiệu lực trong phiên xem và đặt lại khi tải lại trang. Tài khoản khách và Chat trả lời tự động chạy trên máy. Khách có thể bấm gọi điện hoặc gửi email đặt mua. Trang không tự gửi đơn hoặc xử lý thanh toán.
 
 Cấu trúc
 • index.html chứa bố cục và liên kết cuối trang. style.css định dạng cho máy tính và điện thoại.

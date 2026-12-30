@@ -254,7 +254,8 @@ function cart() {
       <p>Tạm tính <span>${cash(sum)}</span></p>
       <p><button data-action="coupons">Chọn mã giảm giá ›</button><span>−${cash(off)}</span></p>
       <p>Tổng cộng ${money(sum-off)}</p>
-      <small>Gian hàng minh họa, chưa nhận đơn hoặc thanh toán.</small>
+      <small>Khi đặt mua, hãy gửi tên sản phẩm, số lượng và cỡ giày (nếu có).</small>
+      ${$('.contact').outerHTML}
     </div>` : '<div class="empty">Giỏ hàng đang trống.<button data-cat="0">Chọn sản phẩm</button></div>');
 }
 
@@ -278,7 +279,7 @@ const questions = [
   ['Chọn cỡ giày ở đâu?', 'Mở sản phẩm giày, chọn cỡ EU từ 36 đến 44 rồi bấm “Thêm vào giỏ hàng”. Bạn có thể thêm nhiều cỡ của cùng một mẫu.','<button data-cat="2">Xem các mẫu giày ›</button>'],
   ['Làm sao để được giảm 60K?', 'Lưu mã giảm 60K và chọn sản phẩm có tổng giá trị từ 500.000₫. Giỏ hàng sẽ tự động chọn một mã có lợi nhất.', '<button data-action="coupons">Mở kho voucher ›</button>'],
   ['Xem ảnh và thông số ở đâu?', 'Bấm vào sản phẩm, sau đó bấm vào ảnh để phóng to. Liên kết “Xem thông số tại VNB” dẫn tới thông tin của đúng mẫu.', '<button data-cat="0">Xem sản phẩm ›</button>'],
-  ['Tôi đặt hàng thế nào?', 'Đây là gian hàng minh họa, chưa nhận đơn hay thanh toán. Bạn có thể thử thêm sản phẩm, thay đổi số lượng và áp dụng mã trong giỏ.', '<button data-action="bag">Mở giỏ hàng ›</button>']
+  ['Tôi đặt hàng thế nào?', 'Gọi điện hoặc gửi email cho shop để xác nhận sản phẩm, số lượng và giá bán.', $('.contact').outerHTML]
 ];
 function support(chat=false,answer=-1) {
   const response=answer<0?'':`<div class="reply"><b>${questions[answer][0]}</b><p>${questions[answer][1]}</p>${questions[answer][2]}</div>`;
