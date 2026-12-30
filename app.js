@@ -44,20 +44,10 @@ const file = name => 'images/' + name + '.webp';
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d').replace(/[^a-z0-9]/g,'');
 const best = (sum, savedOnly=false) => vouchers.findLast(v => sum >= v.min && (!savedOnly || saved.has(v.off)));
 
-// S? ki?n error c?a ?nh c?n ???c b?t ? giai ?o?n capture.
-document.addEventListener('error', event => {
-  const img = event.target;
-  if (!(img instanceof HTMLImageElement) || !img.dataset.fallback) return;
-  const name = img.dataset.fallback;
-  delete img.dataset.fallback;
-  img.className = name;
-  img.src = file(name);
-}, true);
-
 function photo(i, n=0) {
   const p = products[i];
-  const [name, url] = p.images[n];
-  return `<span class="photo"><img data-fallback="${name}" referrerpolicy="no-referrer" alt="${p.name}" src="${url}"></span>`;
+  const [name] = p.images[n];
+  return `<span class="photo"><img class="${name}" alt="${p.name}" src="${file(name)}"></span>`;
 }
 
 function show(kind, title, html) {
